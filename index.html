@@ -135,7 +135,7 @@
   </main>
 
   <script>
-    const API_BASE = "http://localhost:8000";
+    const API_BASE = "https://parallaxbackend.onrender.com";
 
     function loadScenario(make, model, dtcs, symptoms) {
       document.getElementById("make").value = make;
@@ -167,7 +167,7 @@
         const data = await res.json();
         renderResults(data);
       } catch (err) {
-        alert("Server unreachable. Ensure uvicorn is running on port 8000.");
+        alert("Server unreachable. If this is the first request after a break, the free Render server may take ~30–60 seconds to wake up—try again shortly.");
       } finally {
         btn.innerHTML = `<i class="fa-solid fa-play"></i> Run Diagnostic Engine`;
         btn.disabled = false;
